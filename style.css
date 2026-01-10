@@ -36,7 +36,7 @@ header {
 main {
     width: min(420px, 90%);
     margin: 1rem auto;
-    background-color: #fff;
+    background-color: #e2efb8;
     padding: 1rem;
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
 }
@@ -72,6 +72,7 @@ header h5 {
     font-weight: 600;
     text-transform: uppercase;
 }
+
 
 form {
     display: grid;
